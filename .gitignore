@@ -1,0 +1,11 @@
+.env
+data/
+chroma_data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+INSTALADORES OCR/
+INSTALADOR PostgreSQL/
+denuncias_prueba/
+datos_grupo/

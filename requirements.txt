@@ -1,0 +1,11 @@
+imapclient
+python-docx
+pdfplumber
+python-dotenv
+pytesseract
+pdf2image
+psycopg2-binary
+langchain
+langchain-google-genai
+langchain-chroma
+chromadb
